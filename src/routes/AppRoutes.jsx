@@ -4,7 +4,7 @@ import Signup from "../pages/signup";
 import Login from "../pages/login";
 import Contact from "../pages/contact";
 import ForgotPassword from "../pages/forgot";
-import Home from "../pages/node";
+import Home from "../pages/Home";
 
 const AppRoutes = () => {
   return (
